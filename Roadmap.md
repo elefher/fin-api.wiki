@@ -1,6 +1,19 @@
 # Welcome to the ProjectFin-API Roadmap!
 ***
-### Project scope: 
+### Scope:
 ProjectFin's goal is to deliver a simple and useful tool for monitoring expenses and personal financial data.
 
 ProjectFin aims to analyze spending habits and provide insights to the users on improving their financial status. ProjectFin focuses on expenses and gives useful feedback through tracking credit scores, bills, etc. Users will be able to access and update their data easily from any platform through this API.
+
+### Schedule:
+**1st API Production Version Includes:**
+* Authentication with Google and Facebook.
+* App should be fully dockerized.
+* Create CRUD service for accounts (bank, savings, credit card etc).
+* Create CRUD service categories (shoping, car, gym, home, etc).
+* Create CRUD service transactions (transactions can be either expense, income, or transfer).
+* Create search query for transactions (by date, category, account, type expense, income, or transfer).
+* Write documentation for each API endpoint. Should contain requests and responses in detail.
+
+### Milestones:
+* [Production Version 1](https://github.com/elefher/fin-api/milestone/1)
